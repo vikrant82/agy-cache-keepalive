@@ -1,0 +1,10 @@
+{
+  "name": "agy-cache-keepalive",
+  "displayName": "Antigravity Cache Keepalive",
+  "description": "Keep Antigravity prompt caches warm across idle review or testing pauses using phase-aligned, bounded daemon schedules.",
+  "suggestedPrompts": [
+    "Keep the cache warm while I review this artifact",
+    "Enable cache keepalive for 15 minutes",
+    "Keepalive off"
+  ]
+}
